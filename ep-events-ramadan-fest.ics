@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EP Events//Ramadan Fest//EN
+BEGIN:VEVENT
+UID:ep-events-ramadan-fest-2026@example.com
+DTSTAMP:20260130T000000Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260202
+SUMMARY:EP Events — Ramadan Fest
+DESCRIPTION:120+ Vendors, 2 days, 1 Epic & Unmissable Weekend
+LOCATION:Saffron Gallery, London
+END:VEVENT
+END:VCALENDAR
